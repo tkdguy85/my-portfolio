@@ -13,13 +13,13 @@ const demos = [
   },
   {
     id: 2,
-    name: "",
-    description: "",
+    name: "F1 Test Data",
+    description: "Testing dashboard tracking the 2026 Formula 1 pre-season testing.",
     image: "/projects/f1-data.png",
-    link: "",
-    tech: [""],
-    tags: [""],
-    gitHubUrl: ""
+    link: "https://tkdguy85.github.io/f1-test-data/",
+    tech: ["React", "Python3", "ChartJS"],
+    tags: ["Formula 1", "dashboard", "test data"],
+    gitHubUrl: "https://github.com/tkdguy85/f1-test-data"
   },
   {
     id: 3,

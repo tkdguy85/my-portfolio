@@ -7,7 +7,7 @@ const demos = [
     description: "Digital business card for the lovely Salena Metreger, an incredible vocal artist and have I mentioned 'my wife'?",
     image: "/projects/salena-mvo.png",
     link: "https://salenamvo.com",
-    tech: ["VueJS"],
+    tech: ["VueJS", "Cloudflare"],
     tags: ["Small Business","VoiceOver", "Artist"],
     gitHubUrl: "https://github.com/tkdguy85/voice-over"
   },
@@ -27,7 +27,7 @@ const demos = [
     description: "An online guitar tuner that I built to help me keep pace with tuning my small collection of guitars",
     image: "/projects/guitar-tuner.png",
     link: "https://github.com/tkdguy85/guitar-tuner",
-    tech: ["VueJS", "MIDI generator"],
+    tech: ["VueJS", "MIDI", "Claude Code"],
     tags: ["bass guitar", "tuner", "music"],
     gitHubUrl: "https://tkdguy85.github.io/guitar-tuner/"
   },
@@ -40,7 +40,7 @@ const projects = [
     description: "One of my favorite sites to work on. Responsible for on-going maintenance, CMS updates, and component refreshers.",
     image: "/projects/Ashes.png",
     link: "https://ashesdiamonds.com",
-    tech: ["Monolithic Rails"],
+    tech: ["Monolithic Rails", "Commerce7"],
     tags: ["FINE", "RAILS", "CMS"],
     gitHubUrl: "" // Private Repo
   },

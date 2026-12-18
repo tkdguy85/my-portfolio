@@ -23,13 +23,13 @@ const demos = [
   },
   {
     id: 3,
-    name: "",
-    description: "",
+    name: "Digital Guitar Tuner",
+    description: "An online guitar tuner that I built to help me keep pace with tuning my small collection of guitars",
     image: "/projects/guitar-tuner.png",
-    link: "",
-    tech: [""],
-    tags: [""],
-    gitHubUrl: ""
+    link: "https://github.com/tkdguy85/guitar-tuner",
+    tech: ["VueJS", "MIDI generator"],
+    tags: ["bass guitar", "tuner", "music"],
+    gitHubUrl: "https://tkdguy85.github.io/guitar-tuner/"
   },
 ]
 

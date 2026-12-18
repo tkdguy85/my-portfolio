@@ -1,5 +1,38 @@
 import { ExternalLink, Github, ArrowRight } from "lucide-react"
 
+const demos = [
+  {
+    id: 1,
+    name: "",
+    description: "",
+    image: "/projects/Ashes.png",
+    link: "",
+    tech: [""],
+    tags: [""],
+    gitHubUrl: "" // Private Repo
+  },
+  {
+    id: 2,
+    name: "",
+    description: "",
+    image: "/projects/Ashes.png",
+    link: "",
+    tech: [""],
+    tags: [""],
+    gitHubUrl: "" // Private Repo
+  },
+  {
+    id: 3,
+    name: "",
+    description: "",
+    image: "/projects/Ashes.png",
+    link: "",
+    tech: [""],
+    tags: [""],
+    gitHubUrl: "" // Private Repo
+  },
+]
+
 const projects = [
   {
     id: 1,
@@ -9,7 +42,6 @@ const projects = [
     link: "https://ashesdiamonds.com",
     tech: ["Monolithic Rails"],
     tags: ["FINE", "RAILS", "CMS"],
-    demoUrl: "",
     gitHubUrl: "" // Private Repo
   },
   {
@@ -20,7 +52,6 @@ const projects = [
     link: "https://paeengineers.com",
     tech: ["Monolithic Rails"],
     tags: ["FINE", "RAILS", "CMS"],
-    demoUrl: "",
     gitHubUrl: "" // Private Repo
   },
   {
@@ -31,7 +62,6 @@ const projects = [
     link: "https://frankfamilyvineyards.com",
     tech: ["WordPress", "Monolithic Rails"],
     tags: ["FINE", "WORDPRESS", "E-COMMERCE"],
-    demoUrl: "",
     gitHubUrl: "" // Private Repo
   },
   {
@@ -42,7 +72,6 @@ const projects = [
     link: "https://curatorhotels.com",
     tech: ["VueJS", "FAE CMS"],
     tags: ["FINE", "RAILS", "CMS", "VUEJS"],
-    demoUrl: "",
     gitHubUrl: "" // Private Repo
   }, 
   {
@@ -53,7 +82,6 @@ const projects = [
     link: "https://rubicontp.com",
     tech: ["VueJS", "FAE CMS"],
     tags: ["FINE", "RAILS", "CMS", "VUEJS"],
-    demoUrl: "",
     gitHubUrl: "" // Private Repo
   },
   {
@@ -64,7 +92,6 @@ const projects = [
     link: "https://vistapointadvisors.com",
     tech: ["VueJS", "FAE CMS"],
     tags: ["FINE", "RAILS", "CMS", "VUEJS"],
-    demoUrl: "",
     gitHubUrl: "" // Private Repo
   }
 ]
@@ -76,6 +103,8 @@ export const ProjectSection = () => {
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
           My <span className="text-primary">Projects</span>
         </h2>
+
+        <p className="mb-12 text-center mx-auto max-w-2xl">A small peek of what my personal projects</p>
 
         <p className="mb-12 text-center mx-auto max-w-2xl">Here's a snippet of some of the projects I worked on during my tenure with <a href="https://www.wearefine.com/" className="text-primary font-bold text-muted-foreground" target="_blank" rel="noopener noreferrer">FINE</a>.</p>
 

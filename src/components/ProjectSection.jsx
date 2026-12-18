@@ -14,7 +14,7 @@ const demos = [
   {
     id: 2,
     name: "F1 Test Data",
-    description: "Testing dashboard tracking the 2026 Formula 1 pre-season testing.",
+    description: "Data dashboard for the 2026 Formula 1 pre-season testing. Showcases a plethora of data across 3 days.",
     image: "/projects/f1-data.png",
     link: "https://tkdguy85.github.io/f1-test-data/",
     tech: ["React", "Python3", "ChartJS"],
@@ -104,9 +104,79 @@ export const ProjectSection = () => {
           My <span className="text-primary">Projects</span>
         </h2>
 
+        {/* Personal Demos */}
+
         <p className="mb-12 text-center mx-auto max-w-2xl">A small peek of what my personal projects</p>
 
-        <p className="mb-12 text-center mx-auto max-w-2xl">Here's a snippet of some of the projects I worked on during my tenure with <a href="https://www.wearefine.com/" className="text-primary font-bold text-muted-foreground" target="_blank" rel="noopener noreferrer">FINE</a>.</p>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          { demos.map((project) => (
+            <div 
+              key={project.id} 
+              className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover h-full flex flex-col"
+            >
+              <div className="h-48 overflow-hidden">
+                {(() => {
+                  // Ensure public images respect Vite's base (useful when base !== '/')
+                  const imgPath = project.image?.startsWith('/') ? project.image.slice(1) : project.image
+                  const imageSrc = `${import.meta.env.BASE_URL || '/'}${imgPath}`
+                  return (
+                    <img
+                      src={imageSrc}
+                      alt={project.name}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
+                  )
+                })()}
+              </div>
+              
+              <div className="p-6 flex flex-col flex-1">
+                <div className="flex flex-wrap gap-2 mb-4">
+                  { project.tech.map((tech, index) => (
+                    <span 
+                      key={index} 
+                      className="px-3 py-2 text-xs font-medium border rounded-full bg-secondary/70 text-secondary"
+                    >
+                      {tech}
+                    </span>
+                  )) }
+                </div>
+                
+                <h3 className="text-xl font-semibold mb-2">{project.name}</h3>
+                <p className="text-sm text-muted-foreground mb-4">{project.description}</p>
+
+                {/* Personal Projects */}
+                {(project.link && project.link.length > 0) && (
+                  <div className="flex justify-around items-center mt-auto">
+                    { project.link && (
+                      <a 
+                        href={project.link} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="text-primary hover:underline text-sm"
+                      >
+                        <ExternalLink className="inline mr-1" /> Demo Site
+                      </a>
+                    )}
+                    { project.gitHubUrl && (
+                      <a 
+                        href={project.gitHubUrl} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="text-primary hover:underline text-sm"
+                      >
+                        <Github className="inline mr-1" /> Source Code
+                      </a>
+                    )}
+                  </div>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+
+
+        {/* FINE Projects */}
+        <p className="my-12 text-center mx-auto max-w-2xl">Here's a snippet of some of the projects I worked on during my tenure with <a href="https://www.wearefine.com/" className="text-primary font-bold text-muted-foreground" target="_blank" rel="noopener noreferrer">FINE</a>.</p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           { projects.map((project) => (
@@ -161,32 +231,6 @@ export const ProjectSection = () => {
                       </a>
                     )}
                     <p>A <a href="https://www.wearefine.com/" className="text-primary" target="_blank" rel="noopener noreferrer">FINE</a> site</p>
-                  </div>
-                )}
-
-                {/* Personal Projects */}
-                {(project.demoUrl || project.gitHubUrl) && (
-                  <div className="flex justify-around items-center mt-auto">
-                    { project.demoUrl && (
-                      <a 
-                        href={project.demoUrl} 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="text-primary hover:underline text-sm"
-                      >
-                        <ExternalLink className="inline mr-1" /> Demo Site
-                      </a>
-                    )}
-                    { project.gitHubUrl && (
-                      <a 
-                        href={project.gitHubUrl} 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="text-primary hover:underline text-sm"
-                      >
-                        <Github className="inline mr-1" /> Source Code
-                      </a>
-                    )}
                   </div>
                 )}
               </div>

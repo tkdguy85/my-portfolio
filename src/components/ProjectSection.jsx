@@ -3,33 +3,33 @@ import { ExternalLink, Github, ArrowRight } from "lucide-react"
 const demos = [
   {
     id: 1,
-    name: "",
-    description: "",
-    image: "/projects/Ashes.png",
-    link: "",
-    tech: [""],
-    tags: [""],
-    gitHubUrl: "" // Private Repo
+    name: "Salena MVO",
+    description: "Digital business card for the lovely Salena Metreger, an incredible vocal artist and have I mentioned 'my wife'?",
+    image: "/projects/salena-mvo.png",
+    link: "https://salenamvo.com",
+    tech: ["VueJS"],
+    tags: ["Small Business","VoiceOver", "Artist"],
+    gitHubUrl: "https://github.com/tkdguy85/voice-over"
   },
   {
     id: 2,
     name: "",
     description: "",
-    image: "/projects/Ashes.png",
+    image: "/projects/f1-data.png",
     link: "",
     tech: [""],
     tags: [""],
-    gitHubUrl: "" // Private Repo
+    gitHubUrl: ""
   },
   {
     id: 3,
     name: "",
     description: "",
-    image: "/projects/Ashes.png",
+    image: "/projects/guitar-tuner.png",
     link: "",
     tech: [""],
     tags: [""],
-    gitHubUrl: "" // Private Repo
+    gitHubUrl: ""
   },
 ]
 

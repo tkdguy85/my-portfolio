@@ -16,9 +16,9 @@ export const HeroSection = () => {
           </h1>
         </div>
         
-        <h2 className="text-2xl md:text-3xl font-bold my-10 text-glow">Welcome to my space (not 'that' other one)</h2>
+        <h2 className="text-2xl md:text-3xl font-bold my-10 text-glow">Full-stack Software Dev</h2>
 
-        <p className="text-lg md:text-xl mb-8 text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">I'm a SoCal based software developer. I previously worked for a branding agency in a fullstack role and am looking for my next fulltime adventure. I enjoy working in both a large, collaborative environments, as well as off to the side, in my own little playgrounds. Peep my projects and learn more about me below. Thanks for stopping by!</p>
+        <p className="text-lg md:text-xl mb-8 text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">Yo! I'm a SoCal based software developer. I previously worked for a branding agency in a fullstack role and am looking for my next fulltime adventure. I enjoy working in both a large, collaborative environments, as well as off to the side, in my own little corner of the internet. Peep my projects and learn more about me below. Thanks for stopping by!</p>
 
         <div className="pt-4 opacity-0 animate-fade-in-delay-4">
           <a 
